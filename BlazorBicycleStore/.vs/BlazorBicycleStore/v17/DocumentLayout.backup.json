@@ -1,0 +1,134 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\tfs\\local\\source\\repos\\BlazorBicycleStore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{417BC389-3DEF-4A73-9943-7351D8EE69AF}|BlazorBicycleStore.csproj|c:\\tfs\\local\\source\\repos\\blazorbicyclestore\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{417BC389-3DEF-4A73-9943-7351D8EE69AF}|BlazorBicycleStore.csproj|solutionrelative:components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{417BC389-3DEF-4A73-9943-7351D8EE69AF}|BlazorBicycleStore.csproj|c:\\tfs\\local\\source\\repos\\blazorbicyclestore\\components\\pages\\bikepages\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{417BC389-3DEF-4A73-9943-7351D8EE69AF}|BlazorBicycleStore.csproj|solutionrelative:components\\pages\\bikepages\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{417BC389-3DEF-4A73-9943-7351D8EE69AF}|BlazorBicycleStore.csproj|c:\\tfs\\local\\source\\repos\\blazorbicyclestore\\components\\pages\\bikepages\\create.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{417BC389-3DEF-4A73-9943-7351D8EE69AF}|BlazorBicycleStore.csproj|solutionrelative:components\\pages\\bikepages\\create.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{417BC389-3DEF-4A73-9943-7351D8EE69AF}|BlazorBicycleStore.csproj|c:\\tfs\\local\\source\\repos\\blazorbicyclestore\\components\\pages\\bikepages\\edit.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{417BC389-3DEF-4A73-9943-7351D8EE69AF}|BlazorBicycleStore.csproj|solutionrelative:components\\pages\\bikepages\\edit.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{417BC389-3DEF-4A73-9943-7351D8EE69AF}|BlazorBicycleStore.csproj|c:\\tfs\\local\\source\\repos\\blazorbicyclestore\\components\\pages\\bikepages\\delete.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{417BC389-3DEF-4A73-9943-7351D8EE69AF}|BlazorBicycleStore.csproj|solutionrelative:components\\pages\\bikepages\\delete.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{417BC389-3DEF-4A73-9943-7351D8EE69AF}|BlazorBicycleStore.csproj|c:\\tfs\\local\\source\\repos\\blazorbicyclestore\\components\\pages\\bikepages\\details.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{417BC389-3DEF-4A73-9943-7351D8EE69AF}|BlazorBicycleStore.csproj|solutionrelative:components\\pages\\bikepages\\details.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{99b8fa2f-ab90-4f57-9c32-949f146f1914}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\tfs\\local\\source\\repos\\BlazorBicycleStore\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "Components\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\tfs\\local\\source\\repos\\BlazorBicycleStore\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-20T13:44:37.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.razor",
+              "DocumentMoniker": "C:\\tfs\\local\\source\\repos\\BlazorBicycleStore\\Components\\Pages\\BikePages\\Index.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\BikePages\\Index.razor",
+              "ToolTip": "C:\\tfs\\local\\source\\repos\\BlazorBicycleStore\\Components\\Pages\\BikePages\\Index.razor",
+              "RelativeToolTip": "Components\\Pages\\BikePages\\Index.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-20T11:39:37.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Create.razor",
+              "DocumentMoniker": "C:\\tfs\\local\\source\\repos\\BlazorBicycleStore\\Components\\Pages\\BikePages\\Create.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\BikePages\\Create.razor",
+              "ToolTip": "C:\\tfs\\local\\source\\repos\\BlazorBicycleStore\\Components\\Pages\\BikePages\\Create.razor",
+              "RelativeToolTip": "Components\\Pages\\BikePages\\Create.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-20T13:23:51.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Edit.razor",
+              "DocumentMoniker": "C:\\tfs\\local\\source\\repos\\BlazorBicycleStore\\Components\\Pages\\BikePages\\Edit.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\BikePages\\Edit.razor",
+              "ToolTip": "C:\\tfs\\local\\source\\repos\\BlazorBicycleStore\\Components\\Pages\\BikePages\\Edit.razor",
+              "RelativeToolTip": "Components\\Pages\\BikePages\\Edit.razor",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAADcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-20T13:22:58.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Delete.razor",
+              "DocumentMoniker": "C:\\tfs\\local\\source\\repos\\BlazorBicycleStore\\Components\\Pages\\BikePages\\Delete.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\BikePages\\Delete.razor",
+              "ToolTip": "C:\\tfs\\local\\source\\repos\\BlazorBicycleStore\\Components\\Pages\\BikePages\\Delete.razor",
+              "RelativeToolTip": "Components\\Pages\\BikePages\\Delete.razor",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-20T13:28:16.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Details.razor",
+              "DocumentMoniker": "C:\\tfs\\local\\source\\repos\\BlazorBicycleStore\\Components\\Pages\\BikePages\\Details.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\BikePages\\Details.razor",
+              "ToolTip": "C:\\tfs\\local\\source\\repos\\BlazorBicycleStore\\Components\\Pages\\BikePages\\Details.razor",
+              "RelativeToolTip": "Components\\Pages\\BikePages\\Details.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-20T13:23:16.724Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
